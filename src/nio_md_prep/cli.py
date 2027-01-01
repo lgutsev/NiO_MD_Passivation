@@ -186,7 +186,7 @@ def main(argv=None)->int:
     i.add_argument("--node-cpus",type=int,default=64,help="cores per rescue node; must be an exact multiple of --cpus-per-case (default: 64)")
     i.add_argument("--walltime",default="72:00:00",help="walltime for each rescue node job (default: 72:00:00)")
     i.add_argument("--partition",default="workq",help="Slurm partition for rescue node job(s) (default: workq)")
-    i.add_argument("--account",default="loni_perovsk27",help="Slurm account for rescue node job(s)")
+    i.add_argument("--account",default="loni_perovsk28",help="Slurm account for rescue node job(s)")
     i.add_argument("--output-dir",type=Path,help="directory for the generated rescue pool script and case list (default: ROOT/rescue_xtb)")
     i.add_argument("--timeout",type=float,default=300.0,help="seconds allowed for each campaign's discovery audit (default: 300)")
     i.add_argument("--dry-run",action="store_true",help="print the sbatch command(s) that would run without submitting anything")

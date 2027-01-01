@@ -4,7 +4,7 @@
 #SBATCH -n 1
 #SBATCH -c 1
 #SBATCH -t 02:00:00
-#SBATCH -A loni_perovsk27
+#SBATCH -A loni_perovsk28
 #SBATCH -J nio.dcz.ctrl.build
 #SBATCH --array=0-3
 #SBATCH -o nio.dcz.ctrl.build.%A_%a.out
