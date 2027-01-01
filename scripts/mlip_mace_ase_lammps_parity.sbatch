@@ -5,7 +5,7 @@
 #SBATCH -c 8
 #SBATCH --gres=gpu:1
 #SBATCH -t 02:00:00
-#SBATCH -A loni_perovsk27
+#SBATCH -A loni_perovsk28
 #SBATCH -J nio.mlip-parity
 #SBATCH -o nio.mlip-parity.%j.out
 #
