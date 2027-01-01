@@ -1211,7 +1211,7 @@ def write_rescue_pool(
     node_cpus: int = DEFAULT_RESCUE_NODE_CPUS,
     walltime: str = DEFAULT_RESCUE_WALLTIME,
     partition: str = "workq",
-    account: str = "loni_perovsk27",
+    account: str = "loni_perovsk28",
 ) -> dict:
     """Write a reusable pooled-rescue sbatch script plus its case list.
 
@@ -1277,7 +1277,7 @@ def rescue_agglomerations(
     node_cpus: int = DEFAULT_RESCUE_NODE_CPUS,
     walltime: str = DEFAULT_RESCUE_WALLTIME,
     partition: str = "workq",
-    account: str = "loni_perovsk27",
+    account: str = "loni_perovsk28",
     output_dir: Path | None = None,
     dry_run: bool = False,
     assume_yes: bool = False,
