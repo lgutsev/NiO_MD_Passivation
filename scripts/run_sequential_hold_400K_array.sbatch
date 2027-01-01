@@ -4,7 +4,7 @@
 #SBATCH -n 64
 #SBATCH -c 1
 #SBATCH -t 48:00:00
-#SBATCH -A loni_perovsk27
+#SBATCH -A loni_perovsk28
 #SBATCH -J nio.seq.hold400
 #SBATCH --array=0-2
 #SBATCH -o nio.seq.hold400.%A_%a.out
