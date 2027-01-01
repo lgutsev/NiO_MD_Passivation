@@ -4,7 +4,7 @@
 #SBATCH -n 64
 #SBATCH -c 1
 #SBATCH -t 24:00:00
-#SBATCH -A loni_perovsk27
+#SBATCH -A loni_perovsk28
 #SBATCH -J ito.pilot
 #SBATCH --array=0-2
 #SBATCH -o ito.pilot.%A_%a.out

@@ -4,7 +4,7 @@
 #SBATCH -n 1
 #SBATCH -c 1
 #SBATCH -t 06:00:00
-#SBATCH -A loni_perovsk27
+#SBATCH -A loni_perovsk28
 #SBATCH -J ito.build
 #SBATCH -o ito.build.%j.out
 # Build every ITO pilot study x Packmol seed into prepared/ito/<study>/s<seed>.

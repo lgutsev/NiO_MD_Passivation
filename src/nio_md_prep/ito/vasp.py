@@ -981,7 +981,7 @@ def sbatch_text(c: Case, s: Settings) -> str:
 #SBATCH -n {r['ntasks']}
 #SBATCH -c 1
 #SBATCH -t {r['time']}
-#SBATCH -A loni_perovsk27
+#SBATCH -A loni_perovsk28
 #SBATCH -J ito_{c.name}
 #SBATCH -o vasp.cpu.%j.out
 

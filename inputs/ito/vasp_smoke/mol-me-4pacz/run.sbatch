@@ -6,7 +6,7 @@
 #SBATCH -n 16
 #SBATCH -c 1
 #SBATCH -t 04:00:00
-#SBATCH -A loni_perovsk27
+#SBATCH -A loni_perovsk28
 #SBATCH -J ito_mol-me-4pacz
 #SBATCH -o vasp.cpu.%j.out
 

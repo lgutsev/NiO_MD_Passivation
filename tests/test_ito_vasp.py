@@ -193,7 +193,7 @@ def test_sbatch_and_hashes(built):
             digest, name = line.split("  ")
             assert hashlib.sha256(files[f"{case}/{name}"].encode()).hexdigest() == digest
         sb = files[f"{case}/run.sbatch"]
-        assert "#SBATCH -A loni_perovsk27" in sb and "vasp_gam" in sb and "Adapted from lgutsev/InterfaceForge@" in sb
+        assert "#SBATCH -A loni_perovsk28" in sb and "vasp_gam" in sb and "Adapted from lgutsev/InterfaceForge@" in sb
         assert "POTCAR.spec" in sb and "sha256sum -c inputs.sha256" in sb
     assert not any(rel.endswith("/POTCAR") for rel in files)      # licensed data is never generated
 

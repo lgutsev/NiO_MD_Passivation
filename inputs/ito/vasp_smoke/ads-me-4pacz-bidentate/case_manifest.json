@@ -114,6 +114,14 @@
     },
     "hydroxylation": {
       "pairs": 6,
+      "requested_pairs": 6,
+      "site_fraction": null,
+      "host": "In",
+      "skipped_sites": [],
+      "clash_free_sites": 18,
+      "exposed_sites": 24,
+      "shortfall_vs_requested_fraction": 0,
+      "achieved_fraction_of_exposed": 0.25,
       "top_in5c_available": 24,
       "top_in5c_excluded_clash": [
         {
@@ -396,8 +404,8 @@
   "provenance": {
     "generator": "nio_md_prep.ito.vasp",
     "source_sha256": {
-      "src/nio_md_prep/ito/vasp.py": "dd735e3c7768e62d642fe532f95e2b83656dae0e7b1d8de318eacc8c96e682f2",
-      "src/nio_md_prep/ito/substrate.py": "8c61cef9db8164f18849ccdd96dedc80ab60979595f7292292dead5737e4e9d1"
+      "src/nio_md_prep/ito/vasp.py": "efed686ab66d5f2770e90620f7796745dd60041cc57ef00391ea8b8903c8e2d7",
+      "src/nio_md_prep/ito/substrate.py": "b1fa0c6fa18ea6b9bc17c6c9a4e4b347f162aac82b784e1eebaab1ed18cde9f8"
     },
     "interfaceforge_conventions": "4501e34081a63e3735336e693bea1eb40ac35cb1"
   },
@@ -408,7 +416,7 @@
     "POTCAR.spec": "fd00ce7202ef59b0e3ffeec9b25d347338a20a10fc654ce9bf653a27651e83e5",
     "geometry.extxyz": "d591e09bc5400769c26bb881b30746d5509a4e4072976a7199c85a2d0549bd5b",
     "inputs.sha256": "4ad06fcc545dbaaad2a627a305d6a7d4fdf8a2d724217b653d701ceb24877b6c",
-    "run.sbatch": "a10f1d96ea5ff2f9b11237cb7ffd7ddc16fbffeaf64eeed6ff18c48dbcd19771"
+    "run.sbatch": "5e3f299e375bdf25110f28b6fb5fb3b40f1541868a34ed0510abdd4219e9455f"
   },
   "file_order_note": "POSCAR and geometry.extxyz share one atom order (species-sorted, stable)"
 }

@@ -186,7 +186,7 @@ Each `run.sbatch` does the following, in order:
 Resources:
 - slab and adsorbate cases: `workq`, 1 node × 64 tasks
 - molecules: `single`, 16 tasks
-- account: `loni_perovsk27`
+- account: `loni_perovsk28`
 
 The generated POTCAR must not be committed. Add `POTCAR` (and `WAVECAR`/`CHGCAR`) to `.gitignore` before
 committing results.
