@@ -4,7 +4,7 @@
 #SBATCH -n 1
 #SBATCH -c 1
 #SBATCH -t 02:00:00
-#SBATCH -A loni_perovsk27
+#SBATCH -A loni_perovsk28
 #SBATCH -J nio.lego2.build
 #SBATCH --array=0
 #SBATCH -o nio.lego2.build.%A_%a.out
