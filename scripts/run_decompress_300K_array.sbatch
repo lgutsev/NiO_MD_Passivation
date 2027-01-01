@@ -4,7 +4,7 @@
 #SBATCH -n 64
 #SBATCH -c 1
 #SBATCH -t 48:00:00
-#SBATCH -A loni_perovsk27
+#SBATCH -A loni_perovsk28
 #SBATCH -J nio.decomp300
 #SBATCH --array=0-7
 #SBATCH -o nio.decomp300.%A_%a.out

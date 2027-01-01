@@ -2023,7 +2023,7 @@ def _write_xtb_batch(output: Path, cases: list[dict], settings: dict) -> dict:
         ),
         encoding="utf-8",
     )
-    account = str(settings.get("account", "loni_perovsk27"))
+    account = str(settings.get("account", "loni_perovsk28"))
     partition = str(settings.get("partition", "workq"))
     cpus = int(settings.get("cpus", 8))
     walltime = str(settings.get("walltime", "48:00:00"))
