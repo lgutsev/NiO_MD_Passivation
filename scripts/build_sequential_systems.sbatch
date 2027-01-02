@@ -4,7 +4,7 @@
 #SBATCH -n 1
 #SBATCH -c 1
 #SBATCH -t 02:00:00
-#SBATCH -A loni_perovsk27
+#SBATCH -A loni_perovsk28
 #SBATCH -J nio.seq.build
 #SBATCH --array=0-2
 #SBATCH -o nio.seq.build.%A_%a.out
